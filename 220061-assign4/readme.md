@@ -1,9 +1,3 @@
----
-noteId: "9ecd2d70d59711f093da175a86d7dbde"
-tags: []
-
----
-
 # Assignment 4: CUDA Stencils & Scans
 GPU implementations of 3D stencils, prefix sums, grid-search kernels, and small convolutions with CPU cross-checks and profiling hooks.
 

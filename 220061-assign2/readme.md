@@ -1,9 +1,3 @@
----
-noteId: "828fb740d59711f093da175a86d7dbde"
-tags: []
-
----
-
 # Assignment 2: Parallel Profiling & Synchronization
 Performance experiments across 3D convolution, multithreaded word counting, and lock benchmarking.
 
