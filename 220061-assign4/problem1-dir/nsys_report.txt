@@ -1,0 +1,96 @@
+Stencil time on CPU: 5336 ms
+Stencil time on CPU without data init: 606 ms
+Naive kernel time: 669.177 ms
+Naive kernel time without copy: 15.0211 ms
+No differences found between base and test versions
+Shmem kernel time: 560.786 ms
+Shmem kernel time without copy: 12.0138 ms
+No differences found between base and test versions
+Optimized kernel time: 596.99 ms
+Optimized kernel time without copy: 19.8353 ms
+No differences found between base and test versions
+Pinned kernel time: 283.391 ms
+Pinned kernel time without copy: 19.8276 ms
+No differences found between base and test versions
+Generating '/tmp/nsys-report-57ea.qdstrm'
+[1/7] [0%                          ] nsys-report-8d59.nsys-rep[1/7] [0%                          ] nsys-report-8d59.nsys-rep[1/7] [======34%                   ] nsys-report-8d59.nsys-rep[1/7] [================69%         ] nsys-report-8d59.nsys-rep[1/7] [================70%         ] nsys-report-8d59.nsys-rep[1/7] [================71%         ] nsys-report-8d59.nsys-rep[1/7] [=================72%        ] nsys-report-8d59.nsys-rep[1/7] [=================73%        ] nsys-report-8d59.nsys-rep[1/7] [=================74%        ] nsys-report-8d59.nsys-rep[1/7] [==================75%       ] nsys-report-8d59.nsys-rep[1/7] [==================76%       ] nsys-report-8d59.nsys-rep[1/7] [==================77%       ] nsys-report-8d59.nsys-rep[1/7] [==================78%       ] nsys-report-8d59.nsys-rep[1/7] [========================99% ] nsys-report-8d59.nsys-rep[1/7] [========================100%] nsys-report-8d59.nsys-rep[1/7] [========================100%] nsys-report-8d59.nsys-rep
+[2/7] [0%                          ] nsys-report-fe31.sqlite[2/7] [1%                          ] nsys-report-fe31.sqlite[2/7] [2%                          ] nsys-report-fe31.sqlite[2/7] [3%                          ] nsys-report-fe31.sqlite[2/7] [4%                          ] nsys-report-fe31.sqlite[2/7] [5%                          ] nsys-report-fe31.sqlite[2/7] [6%                          ] nsys-report-fe31.sqlite[2/7] [7%                          ] nsys-report-fe31.sqlite[2/7] [8%                          ] nsys-report-fe31.sqlite[2/7] [9%                          ] nsys-report-fe31.sqlite[2/7] [10%                         ] nsys-report-fe31.sqlite[2/7] [11%                         ] nsys-report-fe31.sqlite[2/7] [12%                         ] nsys-report-fe31.sqlite[2/7] [13%                         ] nsys-report-fe31.sqlite[2/7] [14%                         ] nsys-report-fe31.sqlite[2/7] [=15%                        ] nsys-report-fe31.sqlite[2/7] [=16%                        ] nsys-report-fe31.sqlite[2/7] [=17%                        ] nsys-report-fe31.sqlite[2/7] [==18%                       ] nsys-report-fe31.sqlite[2/7] [==19%                       ] nsys-report-fe31.sqlite[2/7] [==20%                       ] nsys-report-fe31.sqlite[2/7] [==21%                       ] nsys-report-fe31.sqlite[2/7] [===22%                      ] nsys-report-fe31.sqlite[2/7] [===23%                      ] nsys-report-fe31.sqlite[2/7] [===24%                      ] nsys-report-fe31.sqlite[2/7] [====25%                     ] nsys-report-fe31.sqlite[2/7] [====26%                     ] nsys-report-fe31.sqlite[2/7] [====27%                     ] nsys-report-fe31.sqlite[2/7] [====28%                     ] nsys-report-fe31.sqlite[2/7] [=====29%                    ] nsys-report-fe31.sqlite[2/7] [=====30%                    ] nsys-report-fe31.sqlite[2/7] [=====31%                    ] nsys-report-fe31.sqlite[2/7] [=====32%                    ] nsys-report-fe31.sqlite[2/7] [======33%                   ] nsys-report-fe31.sqlite[2/7] [======34%                   ] nsys-report-fe31.sqlite[2/7] [======35%                   ] nsys-report-fe31.sqlite[2/7] [=======36%                  ] nsys-report-fe31.sqlite[2/7] [=======37%                  ] nsys-report-fe31.sqlite[2/7] [=======38%                  ] nsys-report-fe31.sqlite[2/7] [=======39%                  ] nsys-report-fe31.sqlite[2/7] [========40%                 ] nsys-report-fe31.sqlite[2/7] [========41%                 ] nsys-report-fe31.sqlite[2/7] [========42%                 ] nsys-report-fe31.sqlite[2/7] [=========43%                ] nsys-report-fe31.sqlite[2/7] [=========44%                ] nsys-report-fe31.sqlite[2/7] [=========45%                ] nsys-report-fe31.sqlite[2/7] [=========46%                ] nsys-report-fe31.sqlite[2/7] [==========47%               ] nsys-report-fe31.sqlite[2/7] [==========48%               ] nsys-report-fe31.sqlite[2/7] [==========49%               ] nsys-report-fe31.sqlite[2/7] [===========50%              ] nsys-report-fe31.sqlite[2/7] [===========51%              ] nsys-report-fe31.sqlite[2/7] [===========52%              ] nsys-report-fe31.sqlite[2/7] [===========53%              ] nsys-report-fe31.sqlite[2/7] [============54%             ] nsys-report-fe31.sqlite[2/7] [============55%             ] nsys-report-fe31.sqlite[2/7] [============56%             ] nsys-report-fe31.sqlite[2/7] [============57%             ] nsys-report-fe31.sqlite[2/7] [=============58%            ] nsys-report-fe31.sqlite[2/7] [=============59%            ] nsys-report-fe31.sqlite[2/7] [=============60%            ] nsys-report-fe31.sqlite[2/7] [==============61%           ] nsys-report-fe31.sqlite[2/7] [==============62%           ] nsys-report-fe31.sqlite[2/7] [==============63%           ] nsys-report-fe31.sqlite[2/7] [==============64%           ] nsys-report-fe31.sqlite[2/7] [===============65%          ] nsys-report-fe31.sqlite[2/7] [===============66%          ] nsys-report-fe31.sqlite[2/7] [===============67%          ] nsys-report-fe31.sqlite[2/7] [================68%         ] nsys-report-fe31.sqlite[2/7] [================69%         ] nsys-report-fe31.sqlite[2/7] [================70%         ] nsys-report-fe31.sqlite[2/7] [================71%         ] nsys-report-fe31.sqlite[2/7] [=================72%        ] nsys-report-fe31.sqlite[2/7] [=================73%        ] nsys-report-fe31.sqlite[2/7] [=================74%        ] nsys-report-fe31.sqlite[2/7] [==================75%       ] nsys-report-fe31.sqlite[2/7] [==================76%       ] nsys-report-fe31.sqlite[2/7] [==================77%       ] nsys-report-fe31.sqlite[2/7] [==================78%       ] nsys-report-fe31.sqlite[2/7] [===================79%      ] nsys-report-fe31.sqlite[2/7] [===================80%      ] nsys-report-fe31.sqlite[2/7] [===================81%      ] nsys-report-fe31.sqlite[2/7] [===================82%      ] nsys-report-fe31.sqlite[2/7] [====================83%     ] nsys-report-fe31.sqlite[2/7] [====================84%     ] nsys-report-fe31.sqlite[2/7] [====================85%     ] nsys-report-fe31.sqlite[2/7] [=====================86%    ] nsys-report-fe31.sqlite[2/7] [=====================87%    ] nsys-report-fe31.sqlite[2/7] [=====================88%    ] nsys-report-fe31.sqlite[2/7] [=====================89%    ] nsys-report-fe31.sqlite[2/7] [======================90%   ] nsys-report-fe31.sqlite[2/7] [======================91%   ] nsys-report-fe31.sqlite[2/7] [======================92%   ] nsys-report-fe31.sqlite[2/7] [=======================93%  ] nsys-report-fe31.sqlite[2/7] [=======================94%  ] nsys-report-fe31.sqlite[2/7] [=======================95%  ] nsys-report-fe31.sqlite[2/7] [=======================96%  ] nsys-report-fe31.sqlite[2/7] [========================97% ] nsys-report-fe31.sqlite[2/7] [========================98% ] nsys-report-fe31.sqlite[2/7] [========================99% ] nsys-report-fe31.sqlite[2/7] [========================100%] nsys-report-fe31.sqlite[2/7] [========================100%] nsys-report-fe31.sqlite
+[3/7] Executing 'osrtsum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls     Avg (ns)         Med (ns)      Min (ns)     Max (ns)       StdDev (ns)             Name         
+ --------  ---------------  ---------  ---------------  ---------------  ---------  -------------  ---------------  ----------------------
+     43.3    5,719,767,721          2  2,859,883,860.5  2,859,883,860.5  2,134,014  5,717,633,707  4,041,468,590.8  sem_wait              
+     42.9    5,664,338,931         64     88,505,295.8    100,132,136.5      3,691    355,720,787     48,423,268.7  poll                  
+     11.5    1,520,162,239        554      2,743,975.2         18,635.5      1,074    584,634,205     35,106,953.5  ioctl                 
+      2.3      300,367,904         31      9,689,287.2          9,335.0      2,160    152,237,308     37,460,086.9  mmap                  
+      0.0        2,733,070         27        101,224.8         14,785.0      8,750      1,749,172        331,835.8  mmap64                
+      0.0          604,338          9         67,148.7         67,398.0     34,912        130,298         30,861.6  sem_timedwait         
+      0.0          378,274         45          8,406.1          7,309.0      4,192         25,919          3,777.9  open64                
+      0.0          345,200          1        345,200.0        345,200.0    345,200        345,200              0.0  pthread_cond_wait     
+      0.0          331,074         39          8,489.1          4,898.0      1,243         44,869         10,033.6  fopen                 
+      0.0          273,303          4         68,325.8         66,748.0     57,072         82,735         10,654.5  pthread_create        
+      0.0          209,782         25          8,391.3          6,106.0      2,587         22,080          5,910.0  munmap                
+      0.0           94,047          5         18,809.4          9,861.0      5,629         52,861         19,700.9  fgets                 
+      0.0           59,937         30          1,997.9          1,768.5      1,025          6,510          1,109.7  fclose                
+      0.0           40,564         15          2,704.3          2,337.0      1,191          4,900          1,161.8  read                  
+      0.0           39,264          6          6,544.0          6,370.0      1,817         12,195          3,544.3  open                  
+      0.0           30,755         10          3,075.5          1,449.5      1,066         16,254          4,672.7  fwrite                
+      0.0           26,587         10          2,658.7          2,439.0      1,417          4,298          1,022.6  write                 
+      0.0           26,017          2         13,008.5         13,008.5      9,582         16,435          4,845.8  fread                 
+      0.0           25,555          3          8,518.3         10,574.0      3,359         11,622          4,498.7  pipe2                 
+      0.0           23,840          2         11,920.0         11,920.0      6,607         17,233          7,513.7  socket                
+      0.0           18,673          2          9,336.5          9,336.5      5,413         13,260          5,548.7  pthread_cond_broadcast
+      0.0           13,826          1         13,826.0         13,826.0     13,826         13,826              0.0  connect               
+      0.0           10,439          1         10,439.0         10,439.0     10,439         10,439              0.0  fflush                
+      0.0            4,917          4          1,229.3          1,240.0      1,046          1,391            159.7  fcntl                 
+      0.0            4,560          1          4,560.0          4,560.0      4,560          4,560              0.0  fopen64               
+      0.0            2,708          1          2,708.0          2,708.0      2,708          2,708              0.0  bind                  
+      0.0            1,108          1          1,108.0          1,108.0      1,108          1,108              0.0  listen                
+
+[4/7] Executing 'cudaapisum' stats report
+
+ Time (%)  Total Time (ns)  Num Calls    Avg (ns)       Med (ns)      Min (ns)     Max (ns)    StdDev (ns)            Name         
+ --------  ---------------  ---------  -------------  -------------  -----------  -----------  ------------  ----------------------
+     50.3    1,937,814,124          8  242,226,765.5  263,107,289.5  125,995,635  322,219,303  73,683,858.4  cudaMemcpy            
+     30.7    1,182,273,624          2  591,136,812.0  591,136,812.0  587,614,463  594,659,161   4,981,353.7  cudaMallocHost        
+      9.6      371,994,551          2  185,997,275.5  185,997,275.5  184,112,243  187,882,308   2,665,838.5  cudaFreeHost          
+      4.6      178,414,833         16   11,150,927.1          768.0          605  178,391,950  44,597,606.1  cudaEventCreate       
+      2.4       91,633,974          5   18,326,794.8    1,890,280.0        7,780   87,741,671  38,816,108.5  cudaMemcpyToSymbol    
+      1.8       68,335,390          8    8,541,923.8    6,959,723.0        3,019   19,735,177   9,349,320.1  cudaEventSynchronize  
+      0.4       15,336,399          8    1,917,049.9    2,018,053.0      826,712    2,767,938     898,224.7  cudaFree              
+      0.2        8,939,105          8    1,117,388.1    1,319,007.5      166,231    2,118,528     825,557.2  cudaMalloc            
+      0.0          344,804          4       86,201.0       87,124.5       71,909       98,646      12,125.7  cudaLaunchKernel      
+      0.0          145,364          4       36,341.0       36,253.0       34,425       38,433       1,717.0  cudaMemset            
+      0.0          132,012         16        8,250.8        7,499.0        3,131       26,551       5,871.6  cudaEventRecord       
+      0.0           23,753         16        1,484.6          755.5          546        4,478       1,339.4  cudaEventDestroy      
+      0.0           16,723          3        5,574.3        5,652.0        5,254        5,817         289.4  cudaDeviceSynchronize 
+      0.0            1,844          1        1,844.0        1,844.0        1,844        1,844           0.0  cuModuleGetLoadingMode
+
+[5/7] Executing 'gpukernsum' stats report
+
+ Time (%)  Total Time (ns)  Instances    Avg (ns)      Med (ns)     Min (ns)    Max (ns)   StdDev (ns)     GridXYZ         BlockXYZ                      Name                  
+ --------  ---------------  ---------  ------------  ------------  ----------  ----------  -----------  --------------  --------------  ---------------------------------------
+     29.7       19,742,074          1  19,742,074.0  19,742,074.0  19,742,074  19,742,074          0.0    32   32   32     8    8    8  opt_kernel(const double *, double *)   
+     29.7       19,733,715          1  19,733,715.0  19,733,715.0  19,733,715  19,733,715          0.0    32   32   32     8    8    8  pinned_kernel(const double *, double *)
+     22.5       14,939,411          1  14,939,411.0  14,939,411.0  14,939,411  14,939,411          0.0    64   64   64     8    8    8  naive_kernel(const double *, double *) 
+     18.1       12,004,413          1  12,004,413.0  12,004,413.0  12,004,413  12,004,413          0.0    64   64   64     8    8    8  shmem_kernel(const double *, double *) 
+
+[6/7] Executing 'gpumemtimesum' stats report
+
+ Time (%)  Total Time (ns)  Count    Avg (ns)       Med (ns)      Min (ns)     Max (ns)     StdDev (ns)       Operation     
+ --------  ---------------  -----  -------------  -------------  -----------  -----------  -------------  ------------------
+     50.1      973,295,747      4  243,323,936.8  262,741,000.5  125,976,046  321,837,700   83,814,352.5  [CUDA memcpy DtoH]
+     49.5      961,311,914      9  106,812,434.9        1,472.0        1,088  293,035,747  134,627,021.3  [CUDA memcpy HtoD]
+      0.4        7,541,210      4    1,885,302.5    1,885,182.5    1,881,935    1,888,910        3,109.5  [CUDA memset]     
+
+[7/7] Executing 'gpumemsizesum' stats report
+
+ Total (MB)  Count  Avg (MB)   Med (MB)   Min (MB)   Max (MB)   StdDev (MB)      Operation     
+ ----------  -----  ---------  ---------  ---------  ---------  -----------  ------------------
+  4,294.967      9    477.219      0.000      0.000  1,073.742      565.912  [CUDA memcpy HtoD]
+  4,294.967      4  1,073.742  1,073.742  1,073.742  1,073.742        0.000  [CUDA memcpy DtoH]
+  4,294.967      4  1,073.742  1,073.742  1,073.742  1,073.742        0.000  [CUDA memset]     
+
+Generated:
+    /tmp/nsys-report-8d59.nsys-rep
+    /tmp/nsys-report-fe31.sqlite
